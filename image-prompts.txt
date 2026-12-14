@@ -1,0 +1,36 @@
+IMAGE PROMPTS (8 photos). Har photo landscape (16:9) mein banayein.
+Photo ka naam wahi rakhein jo "File" mein likha hai, phir photos/ folder mein daalein.
+Tip: ek hi article ki saari photo ek hi tool aur ek hi session mein banayein, taaki same stove/filter dikhe.
+
+== ARTICLE 1: How to clean a gas stove at home ==
+
+1) File: how-to-clean-gas-stove-at-home-1.jpg  (safai se pehle)
+Realistic photo of a dirty greasy 3-burner stainless steel gas stove in an Indian home kitchen, oil stains and burnt food on the surface, burner caps with grime, natural window light, top-down angle, no flames, no people, sharp focus, 16:9
+
+2) File: how-to-clean-gas-stove-at-home-2.jpg  (tools aur samaan)
+Realistic flat-lay photo on a kitchen counter: baking soda in a bowl, dish-wash liquid bottle, soft brush, old toothbrush, wooden toothpicks, soft cloth, warm water in a tub, bright natural light, clean white background, no text, 16:9
+
+3) File: how-to-clean-gas-stove-at-home-3.jpg  (burner ke chhed saaf karna)
+Realistic close-up photo of a brass gas burner head with small flame holes, a wooden toothpick gently cleaning one hole, gloved hand partly visible, soft kitchen light, shallow depth of field, no flame, 16:9
+
+4) File: how-to-clean-gas-stove-at-home-4.jpg  (safai ke baad)
+Realistic photo of the same style 3-burner stainless steel gas stove, now spotless and shiny, clean burner caps and grates in place, bright natural light, top-down angle, no flames, no people, 16:9
+
+== ARTICLE 2: How to clean kitchen chimney filters ==
+
+5) File: how-to-clean-kitchen-chimney-filter-at-home-1.jpg  (tel wala filter)
+Realistic photo of an oily clogged stainless steel kitchen chimney baffle filter just removed and held over a sink, thick brown grease on the metal, Indian kitchen background, natural light, 16:9
+
+6) File: how-to-clean-kitchen-chimney-filter-at-home-2.jpg  (tools aur samaan)
+Realistic flat-lay photo: baking soda bowl, dish-wash liquid, soft brush, rubber gloves, dry cloth, large plastic tub, on a kitchen counter, bright natural light, white surface, no text, 16:9
+
+7) File: how-to-clean-kitchen-chimney-filter-at-home-3.jpg  (garam paani mein bhigona)
+Realistic photo of a stainless steel chimney filter soaking in a large tub of hot soapy water with foam, steam rising lightly, a soft brush resting beside the tub, kitchen floor or counter, natural light, 16:9
+
+8) File: how-to-clean-kitchen-chimney-filter-at-home-4.jpg  (saaf filter)
+Realistic photo of a clean shiny stainless steel kitchen chimney baffle filter on a white tiled surface, no oil, bright natural light, slight angle to show the slots, no hands, 16:9
+
+== BAAD MEIN ==
+- Photo ko 1200 pixel chaudai ke aas-paas rakhein. make_webp.py baaki sambhal lega.
+- Agar tool mein text ya ajeeb haath/ungliyan dikhein to photo dobara banayein.
+- Kuch tools AI watermark lagate hain, use hataye bina publish na karein.
